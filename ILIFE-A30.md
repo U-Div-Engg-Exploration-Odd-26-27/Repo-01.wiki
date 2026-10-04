@@ -1,4 +1,5 @@
 ## ILIFE A30
+<img width="725" height="702" alt="Screenshot 2026-10-04 152616" src="https://github.com/user-attachments/assets/63524720-0627-4c63-84a2-3cb4cbda0dcc" />
 
 ### 1. Specifications
 
