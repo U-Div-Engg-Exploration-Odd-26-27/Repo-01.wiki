@@ -1,6 +1,7 @@
 ## Eureka Forbes Robo LVac Voice Pro
 
-<img src="PASTE_EUREKA_FORBES_IMAGE_LINK_HERE" alt="Eureka Forbes Robo LVac Voice Pro" width="350">
+<img width="567" height="560" alt="image" src="https://github.com/user-attachments/assets/f8d1cebd-1202-44b2-9acf-3005fd10d64b" />
+
 
 ### 1. Specifications
 
