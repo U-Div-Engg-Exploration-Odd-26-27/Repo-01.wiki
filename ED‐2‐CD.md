@@ -46,7 +46,8 @@
 
 
 
-<img width="1666" height="650" alt="Screenshot 2026-10-03 224213" src="https://github.com/user-attachments/assets/05c43d46-d7b3-4857-853d-0c00ecf5e301" />
+<img width="2007" height="783" alt="Floor Cleaning Robot Functional Flowchart" src="https://github.com/user-attachments/assets/db3d882c-a856-4e8f-a694-cc6971ed7d10" />
+
 
 
 
