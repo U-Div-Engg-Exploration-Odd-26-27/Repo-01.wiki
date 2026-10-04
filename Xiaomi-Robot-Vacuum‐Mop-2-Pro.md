@@ -1,4 +1,5 @@
 ##  Xiaomi Robot Vacuum-Mop 2 Pro
+<img width="920" height="722" alt="Screenshot 2026-10-04 151243" src="https://github.com/user-attachments/assets/9e752806-06aa-4c21-973f-44251577e493" />
 
 
 ### 1. Specifications
