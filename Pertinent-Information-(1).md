@@ -1,5 +1,8 @@
  ILIFE V20
 
+<img width="796" height="781" alt="Screenshot 2026-10-04 150438" src="https://github.com/user-attachments/assets/59dfb272-a1ec-4b7c-80b7-fde9dac060bd" />
+
+
 **Pricing & Basic Details**
 * **Current Price:** ₹14,900
 * **MRP:** ₹49,999
