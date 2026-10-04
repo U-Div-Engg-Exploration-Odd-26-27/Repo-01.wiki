@@ -1,7 +1,7 @@
 
 ## Reference Prototype: Nail Sweeper Cleaning Robot
 
-<img src="PASTE_SNAIL_IMAGE_LINK_HERE" alt="Snail Robot" width="350">
+
 
 ### 1. Specifications
 
