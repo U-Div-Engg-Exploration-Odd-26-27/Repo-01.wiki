@@ -23,3 +23,6 @@
 | **4. Monitor water level unit** | **Spatial** <br>**Data** <br>**Material** | Sensors connected to the water tank <br>Water-level signals trigger alerts and shut-off <br>Water flows into/out of the tank |
 | **5. control the system unit** | **Spatial** <br>**Material** | Components are physically connected <br>Electrical power flows to the components |
 | **6. collect and store unit** | **Spatial** <br>**Data** <br>**Material** | Collection parts are physically connected <br>No direct data exchange <br>Waste and dirty water flow through the system |
+
+
+<img width="1600" height="624" alt="WhatsApp Image 2026-10-04 at 09 23 51" src="https://github.com/user-attachments/assets/75e2caa4-7765-464b-b28e-a99d4b7cc4d5" />
