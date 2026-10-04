@@ -1,4 +1,4 @@
-## Competitor Analysis & Reference Product: ILIFE V20
+ ILIFE V20
 
 **Pricing & Basic Details**
 * **Current Price:** ₹14,900
