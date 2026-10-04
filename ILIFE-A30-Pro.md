@@ -1,4 +1,5 @@
 ## ILIFE A30 Pro
+<img width="558" height="538" alt="image" src="https://github.com/user-attachments/assets/805604d3-a3ac-459f-916a-d2bd9df7cc50" />
 
 ### 1. Specifications
 
