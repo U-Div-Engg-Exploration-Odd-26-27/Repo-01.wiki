@@ -1,5 +1,6 @@
  ECOVACS DEEBOT N30 PLUS
 
+<img width="630" height="555" alt="Screenshot 2026-10-04 150659" src="https://github.com/user-attachments/assets/f3b38acd-dbe0-4e4d-a456-35e3940ccbad" />
 
 
 ### 1. Specifications
