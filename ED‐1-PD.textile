@@ -9,15 +9,13 @@ Problem Definition Version 1.1 (Focus: Objectives)
 
  Objectives:- 
 1. To develop a floor-cleaning machine capable of detecting dirty areas using a suitable dirt-sensing mechanism.   
-1. To clean only the areas that require cleaning, thereby avoiding unnecessary cleaning of already-clean surfaces.   
-1. To reduce human effort and time required for routine floor cleaning.          
-1. To improve cleaning efficiency by automatically responding to detected dirt.                
-1. To reduce unnecessary consumption of water and cleaning materials by avoiding repeated cleaning of clean areas. 
-1. To develop a simple, practical, and user-friendly cleaning system that can be used on common floor surfaces.    
-1. To integrate sensing and cleaning mechanisms into a single system and demonstrate their effectiveness through a working prototype. 
+2. To clean only the areas that require cleaning, thereby avoiding unnecessary cleaning of already-clean surfaces.   
+3. To reduce human effort and time required for routine floor cleaning.          
+4. To improve cleaning efficiency by automatically responding to detected dirt.                
+5. To reduce unnecessary consumption of water and cleaning materials by avoiding repeated cleaning of clean areas. 
+6. To develop a simple, practical, and user-friendly cleaning system that can be used on common floor surfaces.    
+7. To integrate sensing and cleaning mechanisms into a single system and demonstrate their effectiveness through a working prototype. 
  
-
-
 Problem Definition Version 1.2(Focus: Objectives + Functions)  
 Design a semi automatic floor cleaning machine to reduce human effort and improve efficiency by detecting and cleaning only the dirty areas on common floor surfaces. To achieve this, the machine should move autonomously to effectively perform both wet and dry cleaning of spills, mud, and dust using an integrated vacuum system. Additionally, this integrated sensing and cleaning prototype must utilize a docking hub for automatic charging, brush cleaning, and emptying of the water and waste tanks, further reducing unnecessary resource consumption and manual intervention.
 
@@ -35,8 +33,6 @@ Functions:-
 7.The machine should be capable of cleaning different types of dirt, including spills, mud, dust, and other common floor contaminants.
  
 8.The machine should detect dirty areas and direct its cleaning action towards them. 
-
-
  
 **Problem Definition Version 1.3** 
 Design a semi automatic floor cleaning machine to reduce human effort and improve efficiency by autonomously detecting and cleaning only the dirty areas on common floor surfaces. The machine should effectively perform both wet and dry cleaning of spills, mud, and dust using a built-in vacuum system, and automatically return to a docking hub for battery charging, brush cleaning, and tank emptying. This working prototype must be strictly safe for children and pets, operate entirely without harmful chemicals, and feature a dirty-water storage capacity lasting at least two days of normal operation. Finally, the system must remain highly compact—measuring approximately 33–35 cm in width/depth and 9.5–10 cm in height—with a total manufacturing cost not exceeding ₹5,000.  
