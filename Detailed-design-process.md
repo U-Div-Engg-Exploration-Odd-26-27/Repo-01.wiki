@@ -57,3 +57,25 @@
 * **Obstacle Detection:** 2 x HC-SR04 Ultrasonic Sensors mounted on the front bumper (Left and Right for angled wall detection).
 * **Water Level Monitoring:** Magnetic Float Switch installed inside the water tank. Triggers a hardware interrupt on the ESP32 when the tank is empty.
 * **User Controls:** Top-deck SPST Main Power Switch + Tactile push buttons for Start/Stop/Mode selection.
+# Electrical Architecture & ESP32 Pin Mapping
+
+## 1. Power Distribution (High-Current vs. Logic)
+* **12V High-Current Rail:** Routed from the battery through an SPST Main Switch. Directly powers the L298N Motor Driver (for drive wheels) and the Relay Module COM ports (for the 12V vacuum blower).
+* **5V Logic Rail:** Routed through an LM2596 Buck Converter (stepped down from 12V to exactly 5.0V). Powers the ESP32 (via `VIN`), HC-SR04 sensors (`VCC`), Relay module logic (`VCC`), and the 5V water pump.
+* **COMMON GROUND:** The Battery, LM2596, ESP32, L298N, and all sensors MUST share a single connected `GND` circuit.
+
+## 2. ESP32 Pin Assignments
+| Component | Pin | Purpose |
+| :--- | :--- | :--- |
+| **Left Drive Motor** | `GPIO 14` (ENA), `GPIO 26` (IN1), `GPIO 27` (IN2) | PWM Speed & Direction Control |
+| **Right Drive Motor** | `GPIO 25` (ENB), `GPIO 32` (IN3), `GPIO 33` (IN4) | PWM Speed & Direction Control |
+| **Water Pump Relay** | `GPIO 13` | Switches 5V Wet Drip System |
+| **Vacuum/Brush Relay** | `GPIO 22` | Switches 12V Dry Sweep System |
+| **Left HC-SR04** | `GPIO 5` (Trig), `GPIO 18` (Echo) | Left Obstacle Detection |
+| **Right HC-SR04** | `GPIO 19` (Trig), `GPIO 21` (Echo) | Right Obstacle Detection |
+| **Tank Float Switch** | `GPIO 23` | Water Level Alert (Use `INPUT_PULLUP`) |
+
+## 3. ⚠️ CRITICAL HARDWARE SAFEGUARDS (For Circuitry Team)
+1. **L298N 5V Jumper:** Keep the `5V-EN` jumper IN. Do not connect anything to the 5V terminal on the L298N.
+2. **Logic Level Shifting (ESP32 Safety):** The HC-SR04 `ECHO` pins output a 5V signal, which will fry the ESP32's 3.3V GPIO pins. **You must use a voltage divider** (1kΩ resistor in series, 2kΩ to Ground) on GPIO 18 and GPIO 21 to safely step the 5V signal down to 3.3V.
+3. **Relay Isolation:** Remove the `JD-VCC` jumper on the relay module. Power `JD-VCC` from the LM2596 5V rail, and `VCC` from the ESP32 3.3V pin to optically isolate the microcontroller from motor noise.
