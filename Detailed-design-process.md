@@ -42,3 +42,18 @@
 ### Cleaning Subsystems (Assignee: [Name])
 * **Wet System:** Water tank capacity, drip mechanism, microfiber pad mount.
 * **Dry System:** Front roller brush motor type and transmission.
+# Component Layout & Integration Strategy
+
+## 1. Front Stage: Dry Cleaning System
+* **Round Rotating Brush:** Mounted at the flat leading edge. Driven by a dedicated 12V BO motor (side-mounted).
+* **Vacuum Suction:** 12V DC Centrifugal Blower Fan mounted above a compact dustbin. Positioned immediately behind the roller brush to capture kicked-up dust.
+
+## 2. Rear Stage: Wet Cleaning System
+* **Water Tank:** Positioned centrally on the bottom tier over the drive axis.
+* **Spray Nozzle / Dispenser:** 5V Mini DC Water Pump feeding a perforated PVC "drip bar" mounted just behind the drive wheels.
+* **Absorbent Roll:** Free-spinning microfiber-wrapped cylinder mounted at the rear curved edge to wipe the sprayed water.
+
+## 3. Sensor & Control Array
+* **Obstacle Detection:** 2 x HC-SR04 Ultrasonic Sensors mounted on the front bumper (Left and Right for angled wall detection).
+* **Water Level Monitoring:** Magnetic Float Switch installed inside the water tank. Triggers a hardware interrupt on the ESP32 when the tank is empty.
+* **User Controls:** Top-deck SPST Main Power Switch + Tactile push buttons for Start/Stop/Mode selection.
