@@ -1,5 +1,5 @@
 
- Nail Sweeper Cleaning Robot
+ Snail Sweeper Cleaning Robot
 
 <img width="557" height="461" alt="Screenshot 2026-09-29 201943" src="https://github.com/user-attachments/assets/fcccc4bc-09ae-4ec6-b850-13de4fa65977" />
 
@@ -52,5 +52,4 @@
 
 ### 4. Cost
 
-* **Estimated Total Cost:** ₹4,600 – ₹8,080
-* *Note: The final cost depends on component quality and local prices.*
+* **Estimated Total Cost:** ₹50000
