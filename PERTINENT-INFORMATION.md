@@ -1,4 +1,4 @@
-# Robot and Floor Cleaning Product Information
+# PERTINENT INFORMATION
 
 This page combines the product details collected in the eight individual product pages. Specifications, prices, and feature descriptions below are reproduced from those pages and have not been independently verified. Prices are the amounts listed in the source pages.
 
@@ -16,6 +16,9 @@ This page combines the product details collected in the eight individual product
 | Snail Sweeper Cleaning Robot | Prototype magnetic nail sweeper | Arduino-compatible controller; ultrasonic sensing | 12 V battery; target 0.2–0.5 m/s | Estimated ₹50,000 |
 
 ## ECOVACS DEEBOT N30 PLUS
+
+<img width="630" height="555" alt="ECOVACS DEEBOT N30 PLUS product image" src="https://github.com/user-attachments/assets/f3b38acd-dbe0-4e4d-a456-35e3940ccbad" />
+
 
 ### Specifications
 
@@ -57,6 +60,9 @@ This page combines the product details collected in the eight individual product
 
 ## Eureka Forbes Robo LVac Voice Pro
 
+<img width="567" height="560" alt="Eureka Forbes Robo LVac Voice Pro product image" src="https://github.com/user-attachments/assets/f8d1cebd-1202-44b2-9acf-3005fd10d64b" />
+
+
 ### Specifications
 
 | Parameter | Details |
@@ -87,6 +93,9 @@ This page combines the product details collected in the eight individual product
 - MRP: ₹39,999
 
 ## ILIFE A30
+
+<img width="725" height="702" alt="ILIFE A30 product image" src="https://github.com/user-attachments/assets/63524720-0627-4c63-84a2-3cb4cbda0dcc" />
+
 
 ### Specifications
 
@@ -124,6 +133,9 @@ This page combines the product details collected in the eight individual product
 - Current price: ₹17,900
 
 ## ILIFE A30 Pro
+
+<img width="558" height="538" alt="ILIFE A30 Pro product image" src="https://github.com/user-attachments/assets/805604d3-a3ac-459f-916a-d2bd9df7cc50" />
+
 
 ### Specifications
 
@@ -164,6 +176,9 @@ This page combines the product details collected in the eight individual product
 - Current price: ₹21,900
 
 ## ILIFE V20
+
+<img width="796" height="781" alt="ILIFE V20 product image" src="https://github.com/user-attachments/assets/59dfb272-a1ec-4b7c-80b7-fde9dac060bd" />
+
 
 ### Pricing and basic details
 
@@ -211,6 +226,9 @@ V20 robotic vacuum, charging dock, remote control, adaptor, 2-in-1 dust and wate
 
 ## Xiaomi Robot Vacuum-Mop 2 Pro
 
+<img width="920" height="722" alt="Xiaomi Robot Vacuum-Mop 2 Pro product image" src="https://github.com/user-attachments/assets/9e752806-06aa-4c21-973f-44251577e493" />
+
+
 ### Specifications
 
 | Parameter | Details |
@@ -245,6 +263,9 @@ V20 robotic vacuum, charging dock, remote control, adaptor, 2-in-1 dust and wate
 - MRP: ₹39,999
 
 ## Roots Scrub E6050 C
+
+<img width="585" height="457" alt="Roots Scrub E6050 C product image" src="https://github.com/user-attachments/assets/1cf855f6-8b6a-401b-9cf9-f9a5dc4b4667" />
+
 
 ### Main specifications
 
@@ -288,6 +309,9 @@ Automatic floor scrubbing; rotating cylindrical brush dirt removal; dirty-water 
 - Approximate market price: ₹1,80,000
 
 ## Snail Sweeper Cleaning Robot
+
+<img width="557" height="461" alt="Snail Sweeper Cleaning Robot product image" src="https://github.com/user-attachments/assets/fcccc4bc-09ae-4ec6-b850-13de4fa65977" />
+
 
 This page describes a recommended prototype for collecting ferrous material (such as nails) with a magnetic collector. Specifications are prototype recommendations, not necessarily a retail product's verified specifications.
 
